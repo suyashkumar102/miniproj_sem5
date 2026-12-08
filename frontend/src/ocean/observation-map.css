@@ -1,0 +1,149 @@
+.observation-only.local-ocean .viewer,
+.observation-only.local-ocean.has-inspector .viewer {
+  left: 32px;
+  right: 32px;
+  top: 170px;
+  bottom: 20px;
+}
+.observation-map {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 24px;
+  color: #c6e4ec;
+  overflow: auto;
+  animation: introCopyIn 0.6s ease;
+}
+.obs-scene-column {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 450px;
+}
+.observation-map header {
+  padding: 12px 20px;
+}
+.observation-map header span,
+.obs-profile-kicker {
+  color: #62d8d3;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+.observation-map h2 {
+  margin: 8px 0;
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+.observation-map p {
+  font-size: 12px;
+  line-height: 1.6;
+}
+.obs-view-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.observation-map select,
+.observation-map button {
+  background: #0b2936;
+  color: #c6e4ec;
+  border: 1px solid #356170;
+  border-radius: 6px;
+  padding: 7px 12px;
+  cursor: pointer;
+}
+.observation-map button[aria-pressed='true'] {
+  background: #15534f;
+  border-color: #6bf0d8;
+}
+.obs-scene-canvas {
+  position: relative;
+  flex: 1;
+  min-height: 330px;
+}
+.observation-map-note {
+  color: #91aebb;
+  padding: 0 12px;
+}
+.obs-profile-card {
+  border: 1px solid #285361;
+  border-radius: 12px;
+  background: #07151fe8;
+  padding: 20px;
+  overflow: auto;
+}
+.obs-profile-chart {
+  display: block;
+  width: 100%;
+  min-height: 280px;
+  max-height: 390px;
+}
+.obs-profile-chart text {
+  fill: #a8c6d0;
+  font-size: 11px;
+}
+.obs-profile-card a {
+  color: #72e5d3;
+  font-size: 12px;
+}
+.obs-depth-label {
+  color: #b6d1df;
+  font-size: 10px;
+  white-space: nowrap;
+}
+.obs-surface-label {
+  color: #d7f6ed;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  white-space: nowrap;
+  text-shadow: 0 1px 4px #00131c;
+}
+.observation-map .obs-scene-marker {
+  padding: 6px;
+  border-radius: 50%;
+  background: #155d6680;
+  border: 1px solid #6bfff0;
+  position: relative;
+}
+.obs-scene-marker span {
+  display: block;
+  width: 7px;
+  height: 7px;
+  background: #8cfff0;
+  border-radius: 50%;
+}
+.obs-scene-marker b {
+  position: absolute;
+  left: 25px;
+  top: 0;
+  white-space: nowrap;
+  font-size: 10px;
+  background: #06232bdd;
+  padding: 5px;
+}
+@media (max-width: 900px) {
+  .observation-only.local-ocean .viewer,
+  .observation-only.local-ocean.has-inspector .viewer {
+    left: 12px;
+    right: 12px;
+  }
+  .observation-map {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .obs-profile-card {
+    overflow: visible;
+    flex: none;
+  }
+  .obs-scene-column {
+    min-height: 0;
+    flex: none;
+  }
+  .obs-scene-canvas {
+    flex: none;
+    height: 330px;
+  }
+}
